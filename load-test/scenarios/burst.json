@@ -1,0 +1,5 @@
+{
+  "description": "Traffic burst intended to trigger velocity rules.",
+  "tps": 75,
+  "duration": "30s"
+}

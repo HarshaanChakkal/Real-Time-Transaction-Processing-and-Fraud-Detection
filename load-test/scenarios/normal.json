@@ -1,0 +1,5 @@
+{
+  "description": "Normal low-risk card-not-present traffic.",
+  "tps": 10,
+  "duration": "2m"
+}

@@ -1,0 +1,8 @@
+{
+  "description": "Suggested simulator scenarios: FRAUD_HIGH_SPEND, FRAUD_IMPOSSIBLE_TRAVEL, DUPLICATES.",
+  "examples": [
+    "--app.generator.enabled=true --scenario=FRAUD_HIGH_SPEND --tps=5 --seconds=20",
+    "--app.generator.enabled=true --scenario=FRAUD_IMPOSSIBLE_TRAVEL --tps=2 --seconds=20",
+    "--app.generator.enabled=true --scenario=DUPLICATES --tps=5 --seconds=20"
+  ]
+}

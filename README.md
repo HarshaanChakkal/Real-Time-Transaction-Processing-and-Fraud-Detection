@@ -254,8 +254,6 @@ Different cardIds -> concurrent processing
 
 This allows scalable processing while preserving the ordering needed by fraud rules for a single card.
 
-## Review checkpoint
+## Current implementation
 
-Implementation is intentionally paused here.
-
-Next step after approval: scaffold the Spring Boot project, Docker Compose environment, Flyway migrations, Kafka configuration, Redis state store, PostgreSQL entities, and the first vertical slice of asynchronous transaction submission.
+The project now includes a Spring Boot backend, Kafka topics and producers/consumers, Redis-backed fraud state, PostgreSQL persistence with Flyway migrations, Docker Compose infrastructure, a transaction simulator, k6 load-test script, and focused unit tests. See QUICKSTART.md for local run and sample-data instructions.
