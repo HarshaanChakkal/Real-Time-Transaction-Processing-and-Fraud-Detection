@@ -55,7 +55,7 @@ public class KafkaConfig {
                     Instant.now(),
                     payload
             );
-            kafkaTemplate.send(topics.dlqTopic(), record.key(), failed);
+            kafkaTemplate.send(topics.dlqTopic(), (String) record.key(), failed);
         };
         return new DefaultErrorHandler(recoverer, new FixedBackOff(1_000L, 3L));
     }
